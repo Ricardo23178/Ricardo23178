@@ -44,7 +44,7 @@
 
 ## 当前在做
 
-- 安卓端已接上毕设后端，同一份接口契约在 HarmonyOS、Android、pytest 三处行为一致，登录与今日提醒两条主链路都跑通。
+- 同一份接口契约已在管理端、HarmonyOS、Android、pytest 四处对齐；Android 端登录与今日提醒两条主链路跑通，管理端五个业务域全部接真实接口。
 - 补 Kotlin 协程与 ViewModel 的底层理解——目标不是会调 API，而是能讲清为什么这样用。
 
 ---
