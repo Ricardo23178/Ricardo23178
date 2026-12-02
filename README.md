@@ -1,8 +1,10 @@
 # 朱思兴 / Zhu Sixing
 
-2027 届软件工程本科生（湖南信息学院），求职方向 **开发工程师**。
+2027 届软件工程本科生（湖南信息学院）。
 
-主线是移动客户端：HarmonyOS（ArkTS / ArkUI）、Android（Kotlin / MVVM）；服务端能独立写 Spring Boot，习惯顺手给自己的接口补一套自动化测试。
+做过一件我自己觉得拿得出手的事：把同一套用药提醒业务在**三个端各实现一次**——Vue3 管理后台、HarmonyOS 客户端、Android 客户端，服务端 Spring Boot，接口层另有一套自动化用例。
+
+前端熟 Composition API、Element Plus、axios 拦截器封装与路由守卫；客户端熟 ArkUI 与 Compose 两套声明式 UI；后端能独立写接口、事务与测试。三个方向都能上手，最擅长的是把一段业务从前到后接起来。
 
 2096704694@qq.com
 
@@ -10,10 +12,11 @@
 
 ## 一条能跑通的完整链路
 
-不是一个 demo 拆成三个仓，而是同一个系统（家属协同用药提醒）的两个客户端、一个服务端、一套接口测试，每块都能单独跑起来验证：
+不是一个 demo 拆成三个仓，而是同一个系统（家属协同用药提醒）的一个 Web 管理端、两个客户端、一个服务端、一套接口测试，每块都能单独跑起来验证：
 
 | 层 | 仓库 | 做了什么 |
 |---|---|---|
+| 管理端 | [medication-admin](https://github.com/Ricardo23178/medication-admin) | Vue 3 + Element Plus + Vite，7 个页面 / 约 1150 行，覆盖用户、药品、异常事件、通知、审计五个业务域；axios 拦截器统一处理鉴权与错误分支，路由守卫做登录态校验 |
 | 客户端 · 鸿蒙 | [medication-harmony](https://github.com/Ricardo23178/medication-harmony) | HarmonyOS ArkTS 客户端，16 个页面 / 31 个 .ets / 3846 行，含适老化交互与家属协同 |
 | 客户端 · Android | [medication-android](https://github.com/Ricardo23178/medication-android) | Kotlin + Compose 重做同一套业务，37 个文件 / 约 4100 行 / 32 个用例，验证规则确实只在服务端有 |
 | 服务端 | [medication-backend](https://github.com/Ricardo23178/medication-backend) | Spring Boot 3.5 + MyBatis-Plus + MySQL + JWT，用药计划状态机、定时提醒、家属绑定 |
@@ -33,10 +36,11 @@
 
 | 分类 | 内容 |
 |---|---|
-| 语言 | Kotlin · Java · ArkTS / TypeScript · Python · SQL |
+| 语言 | Kotlin · Java · ArkTS / TypeScript · JavaScript · Python · SQL |
+| 前端 | Vue 3 Composition API · Element Plus · Vite · Vue Router · axios 拦截器封装 · 路由守卫 · 前后端分离联调 · 响应式布局 |
 | 移动端 | ArkUI 声明式开发 · Stage 模型生命周期 · 页面路由与状态管理 · MVVM · Compose 与 XML 两套 UI · Retrofit / OkHttp |
 | 服务端 | Spring Boot · MyBatis-Plus · MySQL · JWT · RESTful 接口设计 |
-| 测试与工具 | pytest · Git · DevEco Studio · Android Studio · IntelliJ IDEA |
+| 测试与工具 | pytest · JUnit + MockWebServer · Git · DevEco Studio · Android Studio · IntelliJ IDEA |
 
 ## 当前在做
 
